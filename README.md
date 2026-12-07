@@ -50,7 +50,7 @@ _Продолжаю учиться и добавлять новые инстру
 
 ### Gojo Satoru · GIF
 
-[![Gojo Satoru](https://tenor.com/view/gojo-satoru-gojo-satoru-jujutsu-kaisen-jujutsu-gif-18816212)](https://tenor.com/view/gojo-satoru-gojo-satoru-jujutsu-kaisen-jujutsu-gif-18816212)
+[![Gojo Satoru]\(https://media1.tenor.com/m/tRblV3XGJQAAAAAd/gojo-satoru-gojo.gif)
 
 [Открыть GIF Годзё](https://tenor.com/view/gojo-satoru-gojo-satoru-jujutsu-kaisen-jujutsu-gif-18816212) · [Сакура 🌸](https://tenor.com/search/sakura-gifs)
 
