@@ -1,16 +1,57 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**msiynov30-ux/msiynov30-ux** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# 五条 悟 · Муса
 
-Here are some ideas to get you started:
+### 「На протяжении небес и земли — только я один」
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Frontend-разработчик · изучаю веб-разработку 3 месяца
+
+[Обо мне](#обо-мне) · [Технологии](#технологии) · [Контакты](#контакты)
+
+</div>
+
+---
+
+## 🌀 Обо мне
+
+Привет! Я **Муса**, начинающий frontend-разработчик. Уже **3 месяца изучаю веб-разработку**, создаю первые проекты и развиваю навыки в HTML, CSS и JavaScript.
+
+Мне нравится персонаж **Сатору Годзё** из *Jujutsu Kaisen*, его уверенность и энергия — вдохновение для оформления этого профиля.
+
+- 🌱 Сейчас учусь создавать удобные и красивые веб-интерфейсы
+- ⚡ Практикуюсь и постепенно собираю портфолио
+- 🎯 Моя цель — расти как frontend-разработчик
+
+<div align="center">
+
+🌸 ─────────────── 無量空処 ─────────────── 🌸
+
+</div>
+
+## 🛠️ Технологии
+
+`HTML` · `CSS` · `JavaScript`
+
+_Продолжаю учиться и добавлять новые инструменты по мере практики._
+
+<div align="center">
+
+🌸 ─────────────── 六眼 ─────────────── 🌸
+
+</div>
+
+## 📫 Контакты
+
+- **Gmail:** [siynovmusa750@gmail.com](mailto:siynovmusa750@gmail.com)
+- **WhatsApp:** [0707892441](https://wa.me/0707892441) · [0220721232](https://wa.me/0220721232)
+- **Telegram:** [707892441](https://t.me/707892441)
+
+<div align="center">
+
+### Gojo Satoru · GIF
+
+[![Gojo Satoru](https://tenor.com/view/gojo-satoru-gojo-satoru-jujutsu-kaisen-jujutsu-gif-18816212)](https://tenor.com/view/gojo-satoru-gojo-satoru-jujutsu-kaisen-jujutsu-gif-18816212)
+
+[Открыть GIF Годзё](https://tenor.com/view/gojo-satoru-gojo-satoru-jujutsu-kaisen-jujutsu-gif-18816212) · [Сакура 🌸](https://tenor.com/search/sakura-gifs)
+
+</div>
