@@ -1,6 +1,6 @@
 <div align="center">
-  <img src="![Uploading image.png…]()
-" alt="Сиюнов Муса — Frontend Developer" width="100%">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff9b55,100:fffaf7&height=200&section=header&text=%D0%A1%D0%B8%D1%8E%D0%BD%D0%BE%D0%B2%20%D0%9C%D1%83%D1%81%D0%B0&fontSize=48&fontColor=ffffff&fontAlignY=40&desc=FRONTEND%20DEVELOPER&descAlignY=65&descSize=18" alt="Сиюнов Муса — Frontend Developer" width="100%">
+</div>
 
   <br><br>
 
