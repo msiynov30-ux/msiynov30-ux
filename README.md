@@ -1,12 +1,12 @@
 <div align="center">
+  <img src="./siyunov-musa-banner.svg" alt="Сиюнов Муса — Frontend Developer" width="100%">
+</div>
 
-<img src="./siyunov-musa-banner.svg" alt="Сиюнов Муса — Frontend Developer" width="100%">
-
-<br>
+<div align="center">
 
 Frontend-разработчик · изучаю веб-разработку 3 месяца
 
-Обо мне · Технологии · Контакты
+[Обо мне](#обо-мне) · [Технологии](#технологии) · [Контакты](#контакты)
 
 </div>
 
@@ -50,7 +50,7 @@ _Продолжаю учиться и добавлять новые инстру
 
 ### Gojo Satoru · GIF
 
-![Gojo Satoru](https://media1.tenor.com/m/tRblV3XGJQAAAAAd/gojo-satoru-gojo.gif)
+<img src="https://media1.tenor.com/m/tRblV3XGJQAAAAAd/gojo-satoru-gojo.gif" alt="Gojo Satoru" width="300">
 
 [Открыть GIF Годзё](https://tenor.com/view/gojo-satoru-gojo-satoru-jujutsu-kaisen-jujutsu-gif-18816212) · [Сакура 🌸](https://tenor.com/search/sakura-gifs)
 
