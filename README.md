@@ -1,10 +1,6 @@
 <div align="center">
-
-<img src="https://media1.tenor.com/m/tRblV3XGJQAAAAAd/gojo-satoru-gojo.gif" width="220" alt="Годзё Сатору">
-
-# 五条 悟 · Муса
-
-### 「На протяжении небес и земли — только я один」
+  <img src="./assets/siyunov-musa-banner.svg" alt="Сиюнов Муса" width="100%">
+</div>
 
 Frontend-разработчик · изучаю веб-разработку 3 месяца
 
