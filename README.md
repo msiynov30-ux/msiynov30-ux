@@ -1,9 +1,5 @@
 <div align="center">
-  <img src="./assets/siyunov-musa-banner.svg" alt="Сиюнов Муса" width="100%">
-</div>
-
-Frontend-разработчик · изучаю веб-разработку 3 месяца
-
+  <img src="./siyunov-musa-banner.svg" alt="Сиюнов Муса — Frontend Developer" width="100%">
 </div>
 
 Frontend-разработчик · изучаю веб-разработку 3 месяца
