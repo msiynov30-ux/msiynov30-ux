@@ -1,8 +1,12 @@
-![Сиюнов Муса — Frontend Developer](./siyunov-musa-banner.svg)
+<div align="center">
+
+<img src="./siyunov-musa-banner.svg" alt="Сиюнов Муса — Frontend Developer" width="100%">
+
+<br>
 
 Frontend-разработчик · изучаю веб-разработку 3 месяца
 
-[Обо мне](#обо-мне) · [Технологии](#технологии) · [Контакты](#контакты)
+Обо мне · Технологии · Контакты
 
 </div>
 
@@ -12,11 +16,11 @@ Frontend-разработчик · изучаю веб-разработку 3 м
 
 Привет! Я **Муса**, начинающий frontend-разработчик. Уже **3 месяца изучаю веб-разработку**, создаю первые проекты и развиваю навыки в HTML, CSS и JavaScript.
 
-Мне нравится персонаж **Сатору Годзё** из *Jujutsu Kaisen*, его уверенность и энергия — вдохновение для оформления этого профиля.
+Мне нравится персонаж **Сатору Годзё** из *Jujutsu Kaisen*. Его уверенность и энергия вдохновили оформление этого профиля.
 
-- 🌱 Сейчас учусь создавать удобные и красивые веб-интерфейсы
+- 🌱 Учусь создавать удобные и красивые веб-интерфейсы
 - ⚡ Практикуюсь и постепенно собираю портфолио
-- 🎯 Моя цель — расти как frontend-разработчик
+- 🎯 Хочу расти как frontend-разработчик
 
 <div align="center">
 
@@ -42,15 +46,6 @@ _Продолжаю учиться и добавлять новые инстру
 - **WhatsApp:** [0707892441](https://wa.me/0707892441) · [0220721232](https://wa.me/0220721232)
 - **Telegram:** [707892441](https://t.me/707892441)
 
-<div align="center">
-
-### Gojo Satoru · GIF
-
-[![Gojo Satoru]\(https://media1.tenor.com/m/tRblV3XGJQAAAAAd/gojo-satoru-gojo.gif)
-
-[Открыть GIF Годзё](https://tenor.com/view/gojo-satoru-gojo-satoru-jujutsu-kaisen-jujutsu-gif-18816212) · [Сакура 🌸](https://tenor.com/search/sakura-gifs)
-
-</div> 
 <div align="center">
 
 ### Gojo Satoru · GIF
